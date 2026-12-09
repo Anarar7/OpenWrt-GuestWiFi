@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="850" viewBox="0 0 1200 850">
+<rect width="1200" height="850" fill="white"/>
+<rect x="390" y="20" width="420" height="186" rx="9" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="391" y="21" width="418" height="44" rx="8" fill="#e5edf5"/>
+<text x="404" y="49" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#172334">pos_receipts</text>
+<path d="M390 65 L810 65" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="404" y="92" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">PK  id</text>
+<text x="404" y="123" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">item_name, quantity</text>
+<text x="404" y="154" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">unit_price, total_amount</text>
+<text x="404" y="185" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">created_at</text>
+<rect x="390" y="270" width="420" height="186" rx="9" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="391" y="271" width="418" height="44" rx="8" fill="#e5edf5"/>
+<text x="404" y="299" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#172334">pos_receipt_vouchers</text>
+<path d="M390 315 L810 315" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="404" y="342" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">PK  id</text>
+<text x="404" y="373" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">FK  receipt_id</text>
+<text x="404" y="404" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">FK  voucher_id (UQ)</text>
+<text x="404" y="435" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">print_number, created_at</text>
+<rect x="390" y="520" width="420" height="248" rx="9" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="391" y="521" width="418" height="44" rx="8" fill="#e5edf5"/>
+<text x="404" y="549" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#172334">vouchers</text>
+<path d="M390 565 L810 565" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="404" y="592" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">PK  id, code (UQ)</text>
+<text x="404" y="623" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">duration_minutes</text>
+<text x="404" y="654" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">created_at, first_used_at</text>
+<text x="404" y="685" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">expires_at, status</text>
+<text x="404" y="716" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">client_mac, client_ip</text>
+<text x="404" y="747" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">max_devices</text>
+<rect x="12" y="560" width="285" height="124" rx="9" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="13" y="561" width="283" height="44" rx="8" fill="#e5edf5"/>
+<text x="26" y="589" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#172334">voucher_psk</text>
+<path d="M12 605 L297 605" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="26" y="632" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">PK, FK  voucher_id</text>
+<text x="26" y="663" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">PSK мэдээлэл</text>
+<rect x="903" y="560" width="285" height="124" rx="9" fill="#fff" stroke="#334155" stroke-width="2"/><rect x="904" y="561" width="283" height="44" rx="8" fill="#e5edf5"/>
+<text x="917" y="589" font-family="DejaVu Sans, sans-serif" font-size="20" text-anchor="start" font-weight="bold" fill="#172334">voucher_clients</text>
+<path d="M903 605 L1188 605" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="917" y="632" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">FK  voucher_id</text>
+<text x="917" y="663" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">client_mac, client_ip</text>
+<path d="M600 206 L600 270" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="615" y="225" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">1</text>
+<text x="615" y="260" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">N</text>
+<path d="M600 456 L600 520" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="615" y="475" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">0..1</text>
+<text x="615" y="510" font-family="DejaVu Sans, sans-serif" font-size="19" text-anchor="start" font-weight="normal" fill="#172334">1</text>
+<path d="M297 620 L390 620" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="304" y="610" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#172334">0..1</text>
+<text x="378" y="610" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="end" font-weight="normal" fill="#172334">1</text>
+<path d="M810 620 L903 620" stroke="#334155" stroke-width="2.5" fill="none"/>
+<text x="820" y="610" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="start" font-weight="normal" fill="#172334">1</text>
+<text x="893" y="610" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="end" font-weight="normal" fill="#172334">N</text>
+<text x="600" y="820" font-family="DejaVu Sans, sans-serif" font-size="18" text-anchor="middle" font-weight="normal" fill="#172334">PK — Primary Key     FK — Foreign Key     UQ — Unique</text>
+</svg>

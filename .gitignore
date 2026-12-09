@@ -1,0 +1,25 @@
+# User data and credentials
+*.db
+*.db-*
+*.sqlite
+*.sqlite3
+*.log
+*.psk
+*.key
+*.pem
+*.p12
+.env
+.env.*
+*secret*
+*credential*
+*password*
+*backup*
+*.tar.gz
+*.bak
+*.swp
+.DS_Store
+qr/
+backups/
+logs/
+node_modules/
+__pycache__/
